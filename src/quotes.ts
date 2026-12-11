@@ -5,7 +5,7 @@ export type Quote = {
 }
 
 export const quotes: Quote[] = [
-  { id: 1, text: 'Make it work, then maketh it better.', category: 'coding' },
+  { id: 1, text: 'Make it work, then maketh it better!!!!!', category: 'coding' },
   { id: 2, text: 'Read the error before rewriting the code.', category: 'debugging' },
   { id: 3, text: 'Small steps are still progress.', category: 'motivation' },
   { id: 4, text: 'Write code for the next person!! who reads it.', category: 'coding' },
